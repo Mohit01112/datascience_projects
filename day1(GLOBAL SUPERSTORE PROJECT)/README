@@ -1,0 +1,128 @@
+# 📊 Global Superstore Sales Analysis
+
+## 📌 Project Overview
+This project presents an end-to-end sales and profit analysis of the Global Superstore dataset using Python for Exploratory Data Analysis (EDA) and Power BI for interactive storytelling. The objective is to understand business performance, identify growth trends, detect loss-making products, and provide actionable business insights.
+
+---
+
+## 🎯 Project Objectives
+- Analyze overall sales and profit performance
+- Identify year-wise sales growth trends
+- Compare category and sub-category performance
+- Detect loss-making products
+- Enable region-wise performance analysis
+- Provide data-driven business recommendations
+
+---
+
+## 📂 Dataset Description
+The dataset contains historical retail transaction data including:
+- Order details (Order ID, Order Date)
+- Product information (Category, Sub-Category)
+- Sales and Profit values
+- Regional data (Central, East, West, South)
+
+The raw dataset was cleaned and processed using Python before visualization in Power BI.
+
+---
+
+## 🛠 Tools & Technologies Used
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+- Jupyter Notebook (Exploratory Data Analysis)
+- Power BI Desktop (Dashboard & Storytelling)
+- VS Code
+
+---
+
+## 🔍 Exploratory Data Analysis (EDA)
+EDA was performed in Python to:
+- Understand dataset structure and data types
+- Check and handle missing values
+- Remove duplicate records
+- Convert date columns for time-based analysis
+- Analyze relationships between sales and profit
+- Prepare a clean dataset for Power BI visualization
+
+EDA File: EDA.ipynb
+
+---
+
+## 📈 Power BI Dashboard Overview
+An interactive Power BI dashboard was created to visually analyze business performance.
+
+
+
+### Key Dashboard Components:
+- KPI Cards
+  - Total Sales: 2.30M
+  - Total Profit: 286.40K
+
+- Sales by Year
+  - Highlights sales trends and business growth
+  - Shows a significant increase after 2016
+
+- Sales by Category
+  - Technology is the highest revenue-generating category
+
+- Profit by Sub-Category
+  - Identifies loss-making products such as Tables and Bookcases
+
+- Sales vs Profit (Scatter Plot)
+  - Reveals that higher sales do not always result in higher profit
+
+- Region Slicer
+  - Enables dynamic region-wise analysis
+
+---
+
+## 🧠 Key Insights
+- The business generates strong sales but profitability varies
+- Sales growth increased significantly after 2016
+- Technology category drives the majority of revenue
+- Certain sub-categories consistently cause losses
+- Profitability is not directly proportional to sales volume
+
+---
+
+## 💡 Business Recommendations
+- Focus sales and marketing efforts on high-performing categories
+- Review pricing and discount strategies for loss-making products
+- Improve cost optimization in low-profit areas
+- Track profit trends alongside sales to improve decision-making
+
+---
+
+## 📊 Dashboard Preview
+the dashboard preview is present in the images folder
+
+---
+
+## 📁 Project Structure
+Global_Superstore_Analysis/
+│
+├── data/
+│ └── Cleaned_Superstore.csv
+│
+├── notebooks/
+│ └── EDA.ipynb
+│
+├── powerbi/
+│ └── Global_Superstore_Analysis.pbix
+│
+├── images/
+│ └── dashboard.png
+│
+└── README.md
+
+
+---
+
+## 🎤 Interview Explanation
+I analyzed Global Superstore sales data using Python for exploratory analysis and Power BI for visualization. The project highlights overall sales and profit performance, identifies loss-making products, analyzes category and regional trends, and provides actionable insights to improve business profitability.
+
+---
+
+## ✅ Project Status
+Completed  
+Beginner-to-Intermediate Level  
+Resume & Interview Ready
