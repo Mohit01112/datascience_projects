@@ -23,11 +23,7 @@ The dataset contains student exam performance data, including:
 - Test preparation course
 - Math, Reading, and Writing scores
 
-Dataset File:
-StudentsPerformance.csv
-
-yaml
-Copy code
+Dataset Files: StudentsPerformance.csv & cleaned_student_performance.csv
 
 ---
 
@@ -53,8 +49,6 @@ EDA was performed to:
 Notebook File:
 EDA.ipynb
 
-yaml
-Copy code
 
 ---
 
@@ -77,18 +71,20 @@ The analysis shows that academic preparation and parental background play an imp
 day2(STUDENT PERFORMANCE ANALYSIS)/
 │
 ├── data/
-│ └── StudentsPerformance.csv
-│ └── cleaned_student_performance.csv
+│   ├── StudentsPerformance.csv
+│   └── cleaned_student_performance.csv
 │
 ├── notebooks/
-│ └── EDA.ipynb
+│   └── EDA.ipynb
 │
 ├── images/
+│   ├── avg_score_test_prep.png
+│   ├── avg_score_gender.png
+│   ├── avg_score_parental_education.png
+│   ├── score_distribution.png
+│   └── score_correlation_heatmap.png
 │
 └── README.md
-
-yaml
-Copy code
 
 ---
 
